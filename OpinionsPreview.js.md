@@ -1,0 +1,2 @@
+## Description
+Displays the preview for the top opinions of an Act of a company. Two modes one for long previews one for short (mode: ‘long’, ‘short’). The difference being the display of the links and the length of the text displayed
