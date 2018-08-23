@@ -2,8 +2,8 @@ Here you can find the list of components and their relationship to one another. 
 
 [Constants.js](./constants.js)
 
-Index.js
-* App.js
+[Index.js](./Index.js)
+* [App.js](./App.js)
   * Header.js
     * UserBubble.js
     * CompanyOverview.js
