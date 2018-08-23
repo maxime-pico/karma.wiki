@@ -14,6 +14,3 @@
 * Deliberations.js
 * UserProfile.js
 * UserOpinion.js
-
-## Queries
--
