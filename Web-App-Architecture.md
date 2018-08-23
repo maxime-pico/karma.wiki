@@ -1,6 +1,7 @@
 Here you can find the list of components and their relationship to one another. By clicking on one of them you'll be able to see more information about a specific component like a short description, a list of relevant imports and queries.
 
 Constants.js
+
 Index.js
 * App.js
   * Header.js
