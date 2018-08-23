@@ -7,5 +7,5 @@ Click on the links to learn more about:
 * [Global Routing](./Global-Routing)
 * [Database Architecture](./Database-Architecture)
 * [Technical stack used](./Technical-Stack)
-* Web App Architecture
+* [Web App Architecture](./Web-App-Architecture)
 * Mockups (not uploaded yet)
