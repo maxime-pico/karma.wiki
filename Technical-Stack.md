@@ -9,9 +9,9 @@ Here's the stack used for the project:
   * An offline-first service worker and a web app manifest, meeting all the Progressive Web App criteria.
   * Hassle-free updates for the above tools with a single dependency.
 * **Formatting the code thanks to** [Prettier](/prettier/prettier) — Opinionated Code Formatter
-* **Organising the CSS with**[Styled Components](/styled-components/styled-components) — Visual primitives for React components
+* **Organising the CSS with** [Styled Components](/styled-components/styled-components) — Visual primitives for React components
 * **Handling several page routing thanks to** [React Router](/ReactTraining/react-router) — Declarative routing for React
-* **Testing thanks to**:
+* **Testing thanks to** :
   *[Jest](/facebook/jest) — Delightful JavaScript Testing
   *[Enzyme](/airbnb/enzyme) — JavaScript Testing utilities for React
 * **Backend Handled by**:
