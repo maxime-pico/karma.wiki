@@ -4,9 +4,9 @@ Here you can find the list of components and their relationship to one another. 
 
 [Index.js](./Index.js)
 * [App.js](./App.js)
-  * Header.js
-    * UserBubble.js
-    * CompanyOverview.js
+  * [Header.js](./Header.js)
+    * [UserBubble.js](./Header.js)
+    * [CompanyOverview.js](./CompanyOverview.js)
   * Landing.js
     * SearchBar.js
   * Contact.js
