@@ -14,7 +14,7 @@ Here's the stack used for the project:
 * **Testing thanks to**:
   *[Jest](/facebook/jest) — Delightful JavaScript Testing
   *[Enzyme](/airbnb/enzyme) — JavaScript Testing utilities for React
-* **Backend Handled by*:
+* **Backend Handled by**:
   * [GraphQL](/facebook/graphql) — Query language and execution engine
   * [Apollo GraphQL](/apollographql) — A community building flexible open source tools for GraphQL
   * MySQL database organised by [Prisma](https://www.prisma.io/) and hosted locally (for now) thanks to [Docker](/docker)
