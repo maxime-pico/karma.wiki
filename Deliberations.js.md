@@ -21,6 +21,7 @@ query ActOveriewQuery($companyName: String!) {
     }
   }
 }
+
 query OpinionList($actName: String!, $orderBy: OpinionOrderByInput, $filter: String){
   opinion(regardingWhat: $actName, orderBy: $orderBy, filter: $filter){
     title
@@ -36,6 +37,30 @@ query OpinionList($actName: String!, $orderBy: OpinionOrderByInput, $filter: Str
         }
       }
     }
+  }
+}
+
+mutation ActGradingMutation($affiliatedTo: ID!) {
+  actGrade(gradedTo: $companyName, affiliatedTo: $opinionID, gradedBy: $user, act: $actName, grade: $grade) {
+     gradedTo: company
+     affiliatedTo: $opinionID
+     gardedBy: user
+     act: actName
+     grade: grade
+    }
+  }
+}
+
+mutation PublishOpinionMutation($title: String!, $text: String!) {
+  opinion(regardingWho: $companyName, regardingWhat: $actName, title: $title, text: $text, sources: $sources, tags: $tags writtenBy: $user) {
+    RegardingWho: Company
+    RegardingWhat: ENUM (Acts)
+    Title: String
+    Text: String
+    Sources: [String]
+    Tags: [String]
+    WrittenBy: User
+    Affiliations: [Affiliation]
   }
 }
 ```
