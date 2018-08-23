@@ -1,5 +1,3 @@
-# index.js
-
 ## Description
 Wrapper of the App
 
