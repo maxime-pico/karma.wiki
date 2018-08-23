@@ -5,7 +5,7 @@ This is v0.1 so it's really rough for now and work is in progress, sorry for not
 
 Click on the links to learn more about:
 * [Global Routing](./Global-Routing)
-* Database Architecture
+* [Database Architecture](./Database-Architecture)
 * Technical stack used
 * Web App Architecture
 * Mockups (not uploaded yet)
