@@ -7,19 +7,19 @@ Here you can find the list of components and their relationship to one another. 
   * [Header.js](./Header.js)
     * [UserBubble.js](./Header.js)
     * [CompanyOverview.js](./CompanyOverview.js)
-  * Landing.js
-    * SearchBar.js
-  * Contact.js
-  * About.js
-  * Login.js
-  * Search.js
-    * SearchBar.js
-  * Soul.js
-    * KarmaBubbleAndSlider.js
-      * PandaSlider.js
-    * OverviewList.js
-      * ItemOverview.js
-        * ConvertGradeIntoWords.js
+  * [Landing.js](./Landing.js)
+    * [SearchBar.js](./SearchBar.js)
+  * [Contact.js](./Contact.js)
+  * [About.js](./About.js)
+  * [Login.js](./Login.js)
+  * [Search.js](./Search.js)
+    * [SearchBar.js](./SearchBar.js)
+  * [Soul.js](./Soul.js)
+    * [KarmaBubbleAndSlider.js](./KarmaBubbleAndSlider)
+      * [PandaSlider.js](./PandaSlider.js)
+    * [OverviewList.js](./OverviewList)
+      * [ItemOverview.js](./ItemOverview.js)
+        * [ConvertGradeIntoWords.js](./ConvertGradeIntoWords)
     * SoulExplanation.js
     * CauseCard.js
       * CauseCardTitle.js
