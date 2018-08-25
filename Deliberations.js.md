@@ -10,7 +10,7 @@ Displays the list of opinions of an act of a company and allows one to be able t
 * [OverviewList.js](./OverviewList.js) (props: { actNames, actLogos, actKarmas, mode })
 * [FilterList.js](./FilterList.js) (props: { setFilter(), setSortBy(), tags })
 * [OpinionsPreview.js](./OpinionsPreview.js) (props: {opinion})
-* [PandaSilder.js](./PandaSilder.js) (props: { setKarma() })
+* [PandaSlider.js](./PandaSlider.js) (props: { setKarma() })
 
 ## Queries
 ```
