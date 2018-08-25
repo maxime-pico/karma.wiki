@@ -3,10 +3,10 @@ Page for a specific cause of a company. Showing more details about every Acts. A
 globalKarma = avg of karmas per cause
 
 ## Imports
-* { CAUSE_AND_ACTS } from constants.js
-* KarmaBubbleAndSlider.js (props: { globalkarma, type: ’company’ })
-* OverviewList.js (props: { causeNames, causeLogos, causeKarmas, mode })
-* ActAndOpinionPreview.js (props: { actName, companyName, actDescription })
+* { CAUSE_AND_ACTS } from [constants.js](./constants.js)
+* [KarmaBubbleAndSlider.js](./KarmaBubbleAndSlider.js) (props: { globalkarma, type: ’company’ })
+* [OverviewList.js](./OverviewList.js) (props: { causeNames, causeLogos, causeKarmas, mode })
+* [ActAndOpinionPreview.js](./ActAndOpinionPreview.js) (props: { actName, companyName, actDescription })
 
 ## Queries
 ```
