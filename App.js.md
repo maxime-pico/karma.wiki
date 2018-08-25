@@ -3,14 +3,14 @@
 
 ## Imports
 * Routing
-* Header.js
-* Landing.js
-* Contact.js
-* About.js
-* Login.js
-* Search.js
-* Soul.js
-* Cause.js
-* Deliberations.js
-* UserProfile.js
-* UserOpinion.js
+* [Header.js](./Header.js)
+* [Landing.js](./Landing.js]
+* [Contact.js](./Contact.js)
+* [About.js](./About.js)
+* [Login.js](./Login.js)
+* [Search.js](./Search.js)
+* [Soul.js](./Soul.js)
+* [Cause.js](./Cause.js)
+* [Deliberations.js](./Deliberations.js)
+* [UserProfile.js](./UserProfile.js)
+* [UserOpinion.js](./UserOpinion.js)
