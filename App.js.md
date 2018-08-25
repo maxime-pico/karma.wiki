@@ -4,7 +4,7 @@
 ## Imports
 * Routing
 * [Header.js](./Header.js)
-* [Landing.js](./Landing.js]
+* [Landing.js](./Landing.js)
 * [Contact.js](./Contact.js)
 * [About.js](./About.js)
 * [Login.js](./Login.js)
