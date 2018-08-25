@@ -8,10 +8,10 @@
 
 ## Imports
 * { CAUSE_AND_ACTS } from constants.js
-* KarmaBubbleAndSlider.js (props: { globalkarma, type: ’company’ })
-* OverviewList.js (props: { causeNames, causeLogos, causeKarmas, mode: 0 })
-* SoulExplanation.js
-* CauseCard.js (props: { causeName, causeLogo, causeKarma, companyName})
+* [KarmaBubbleAndSlider.js](./KarmaBubbleAndSlider.js) (props: { globalkarma, type: ’company’ })
+* [OverviewList.js](./OverviewList.js) (props: { causeNames, causeLogos, causeKarmas, mode: 0 })
+* [SoulExplanation.js](./SoulExplanation.js)
+* [CauseCard.js](./CauseCard.js) (props: { causeName, causeLogo, causeKarma, companyName})
 
 ## Queries
 ```
