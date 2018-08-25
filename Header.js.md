@@ -4,5 +4,5 @@
 ## Imports
 * NavLink
 * WithRouter
-* UserBubble.js
-* CompanyOverview.js
+* [UserBubble.js](./UserBubble.js)
+* [CompanyOverview.js](./CompanyOverview.js)
