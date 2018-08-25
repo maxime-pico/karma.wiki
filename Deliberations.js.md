@@ -6,11 +6,11 @@ Displays the list of opinions of an act of a company and allows one to be able t
 * Retrieves tags and filters from the page path as well
 
 ## Imports
-* { CAUSE_AND_ACTS } from constants.js
-* OverviewList.js (props: { actNames, actLogos, actKarmas, mode })
-* FilterList.js (props: { setFilter(), setSortBy(), tags })
-* OpinionsPreview.js (props: {opinion})
-* PandaSilder.js (props: { setKarma() })
+* { CAUSE_AND_ACTS } from [constants.js](./constants.js)
+* [OverviewList.js](./OverviewList.js) (props: { actNames, actLogos, actKarmas, mode })
+* [FilterList.js](./FilterList.js) (props: { setFilter(), setSortBy(), tags })
+* [OpinionsPreview.js](./OpinionsPreview.js) (props: {opinion})
+* [PandaSilder.js](./PandaSilder.js) (props: { setKarma() })
 
 ## Queries
 ```
