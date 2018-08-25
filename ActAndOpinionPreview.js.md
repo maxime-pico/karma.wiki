@@ -4,8 +4,8 @@ Loads the an acts and their details for a specific cause for a specific company 
 * opinions = list of opinions retrieved from query
 
 ## Imports
-* ActPreview.js (props: { actName, opinionCount, topTags, avgGrade, actDescription })
-* OpinionsPreview.js (props: { opinions, mode: ’short’ })
+* [ActPreview.js](./ActPreview.js) (props: { actName, opinionCount, topTags, avgGrade, actDescription })
+* [OpinionsPreview.js](./OpinionsPreview.js) (props: { opinions, mode: ’short’ })
 
 ## Queries
 ```
