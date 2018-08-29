@@ -1,2 +1,2 @@
 Here's a rough graph representing the Architecture of the database and the relationship between the different nodes:
-![Graph representing the Database relationships](https://lh4.googleusercontent.com/EpF7fkGOgLGAlaQBi9IC6hpTYA0Z7A21yxgBbvNv4qv3Xbs2Cw9euNdL2Tw-acq69igVfQnj6PlgqK0lolrV=w2560-h814-rw) 
+![Graph representing the Database relationships](http://drive.google.com/uc?export=view&id=1lflT2ZXqK2JjK-JA3glRVtay4a9Kwn-q) 
