@@ -12,6 +12,7 @@ Here's the stack used for the project:
 * **Organising the CSS with** [Styled Components](/styled-components/styled-components) — Visual primitives for React components
 * **Handling several page routing thanks to** [React Router](/ReactTraining/react-router) — Declarative routing for React
 * **Testing thanks to** :
+  * [Flow](/facebook/flow) —  Static Type Checker for JavaScript
   * [Jest](/facebook/jest) — Delightful JavaScript Testing
   * [Enzyme](/airbnb/enzyme) — JavaScript Testing utilities for React
 * **Backend Handled by**:
